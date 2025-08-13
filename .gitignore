@@ -1,0 +1,16 @@
+﻿# IDE files
+.idea/
+.vscode/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Logs and temporary files
+*.log
